@@ -27,7 +27,8 @@ const features = [
   { num: "06", title: "Carbon Aware", desc: "Dynamic power scaling that responds to grid carbon intensity. Meet your sustainability targets without sacrificing throughput." },
 ];
 
-const partners = ["Google DeepMind", "Meta FAIR", "Microsoft Research", "Toyota", "Samsung", "TSMC", "CERN", "NASA JPL"];
+// Invented names: Axiom is a concept, so it has no real customers.
+const partners = ["Northbeam Labs", "Halden", "Ostra Research", "Kestrel", "Mirrorlake", "Tavus Bio", "Orrery", "Field & Ion"];
 
 const css = `
 @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Azeret+Mono:wght@300;400;500;600;700&display=swap');
@@ -636,6 +637,16 @@ body {
   .cta-row { flex-direction: column; align-items: center; }
   .footer { padding: 24px 20px; }
 }
+@media (max-width: 520px) {
+  .hero-grid, .about-grid, .feat-grid { grid-template-columns: minmax(0, 1fr); }
+  .feat-card { padding: 32px 24px; }
+  .cta-heading { font-size: clamp(22px, 7.2vw, 40px); }
+  .product-name-row { flex-wrap: wrap; gap: 12px; }
+  .hero-h1 { font-size: clamp(36px, 12vw, 52px); }
+  .section-heading { font-size: clamp(20px, 6.4vw, 32px); }
+  .hero-cta-row { flex-direction: column; align-items: stretch; }
+  .hero-cta-row button { justify-content: center; }
+}
 `;
 
 export default function AxiomSite() {
@@ -766,7 +777,7 @@ export default function AxiomSite() {
           <div className="about-right">
             <p className="about-p">
               Founded in 2021 by a team of semiconductor physicists and AI researchers from
-              MIT and TSMC, Axiom set out to solve a fundamental problem: existing hardware
+              two research labs, Axiom set out to solve a fundamental problem: existing hardware
               wasn't designed for the workloads that define modern AI.
             </p>
             <p className="about-p">
@@ -841,8 +852,8 @@ export default function AxiomSite() {
           NUMBERS DON'T <span className="accent">LIE</span>
         </div>
         <div className="section-sub">
-          Independent benchmarks across MLPerf Training v3.1 and proprietary
-          workloads. All figures measured at datacenter-scale deployment.
+          Illustrative figures across training, inference and proprietary
+          workloads. Concept numbers, not measurements.
         </div>
         <div className="bench-list">
           {benchmarks.map((b, i) => (
@@ -914,7 +925,7 @@ export default function AxiomSite() {
 
       {/* ═══ FOOTER ═══ */}
       <footer className="footer">
-        <div className="footer-left">© 2026 Axiom Silicon Inc. All rights reserved.</div>
+        <div className="footer-left">Concept project by Rayyan Ali Shah. Axiom is an invented company.</div>
         <ul className="footer-links">
           <li>Careers</li>
           <li>Press</li>
