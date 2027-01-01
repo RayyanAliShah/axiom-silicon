@@ -1,6 +1,6 @@
 # Axiom Silicon
 
-Landing page concept for an invented AI chip company. **[See it live](https://axion-siicon-chip-site.vercel.app)**
+Landing page concept for an invented AI chip company. **[See it live](https://axionsiiconchip.vercel.app)**
 
 ![Axiom home page: "The chip that thinks" in large lime and white type](preview.jpg)
 
